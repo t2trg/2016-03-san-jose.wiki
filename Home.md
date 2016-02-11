@@ -1,7 +1,7 @@
 # March 2016 T2TRG meeting in San Jose
 
 The March 2016 T2TRG meeting will take place immediately before the
-[IAB IOTSI][IAB Workshop on IoT Semantic Interoperability] in San Jose.
+[IAB Workshop on IoT Semantic Interoperability][IOTSI] in San Jose.
 
 The program for this will have semantic interoperability as a natural
 focus (as well as a natural progression of much of the W3C
