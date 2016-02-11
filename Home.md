@@ -1,10 +1,10 @@
 This Wiki will collect planning input for the March 2016 T2TRG meeting
 in San Jose.
 
-* Date: Tue 2016-03-15 and Wed -16 (colocated with the [IAB IOTSI][IOTSI]
+* Date: Tue 2016-03-15 and Wed -16 (co-located with the [IAB IOTSI][IOTSI]
   workshop that follows on the next two days)
   * Time: 09:00..18:00, both days
-* Location: San Jose, Ericsson (detailed building TBD)
+* Location: San Jose, CA. Ericsson campus. 2795 Augustine Dr, Santa Clara, CA (detailed building TBD)
   * Wed afternoon: Fairmont San Jose (with [OIC])
 * Rooms: TBD (one large, additional breakout rooms available)
 * Registration link: ____
@@ -25,7 +25,7 @@ focus items we have had in previous meetings:
 * Using REST and beyond REST
 * IoT Security
 
-We will also use the opportunity of a nearly colocated OIC meeting to
+We will also use the opportunity of a nearly co-located OIC meeting to
 spend an afternoon together with [OIC] with the objective of mutually
 understanding and stimulating our respective work.
 
