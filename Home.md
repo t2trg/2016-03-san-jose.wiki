@@ -1,5 +1,16 @@
 # March 2016 T2TRG meeting in San Jose
 
+The March 2016 T2TRG meeting will take place immediately before the
+[IAB IOTSI][IAB Workshop on IoT Semantic Interoperability] in San Jose.
+
+The program for this will have semantic interoperability as a natural
+focus (as well as a natural progression of much of the W3C
+collaboration so far); note that security also is/has semantics.  We
+also are looking for some introductory talks in particular from North
+American players, and will share an afternoon with [OIC][].  We
+probably also want to spend some time
+progressing the plugREST and benchmark scenario ideas.
+
 * Date: Tue 2016-03-15 and Wed -16 (co-located with the [IAB IOTSI][IOTSI]
   workshop that follows on the next two days)
   * Time: 09:00..18:00, both days
@@ -12,6 +23,9 @@
 
 [IOTSI]: https://www.iab.org/activities/workshops/iotsi/
 [OIC]: http://openinterconnect.org
+
+(If you want to be part of the IoTSI workshop, don't forget that the
+deadline for a position paper is February 22.)
 
 # Focus of this meeting
 
