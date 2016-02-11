@@ -7,7 +7,7 @@ in San Jose.
 * Location: San Jose, CA. Ericsson campus. 2795 Augustine Dr, Santa Clara, CA (detailed building TBD)
   * Wed afternoon: Fairmont San Jose (with [OIC])
 * Rooms: TBD (one large, additional breakout rooms available)
-* Registration link: ____
+* Registration link: http://goo.gl/forms/qRTKfciZzv
 * Registration deadline: 2016-02-29 (so we can do badges etc. -- yes,
   the meeting facility will be access-controlled)
 
