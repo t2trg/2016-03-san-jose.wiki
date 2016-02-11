@@ -1,5 +1,4 @@
-This Wiki will collect planning input for the March 2016 T2TRG meeting
-in San Jose.
+# March 2016 T2TRG meeting in San Jose
 
 * Date: Tue 2016-03-15 and Wed -16 (co-located with the [IAB IOTSI][IOTSI]
   workshop that follows on the next two days)
