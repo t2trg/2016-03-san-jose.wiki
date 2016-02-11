@@ -1,3 +1,14 @@
+# IRTF Thing-to-Thing Research Group (T2TRG)
+
+The [IRTF][] Thing-to-Thing Research Group ([T2TRG][]) investigates open
+research issues in turning a true “Internet of Things” into reality,
+an Internet where low-resource nodes (“things”, “constrained nodes”)
+can communicate among themselves and with the wider Internet, in order
+to partake in permissionless innovation.
+
+[IRTF]: https://irtf.org
+[T2TRG]: https://irtf.org/t2trg
+
 # March 2016 T2TRG meeting in San Jose
 
 The March 2016 T2TRG meeting will take place immediately before the
