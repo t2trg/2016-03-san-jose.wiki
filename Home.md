@@ -45,10 +45,11 @@ understanding and stimulating our respective work.
 
 # Talk proposals
 
-| Presenter       | Title | # minutes needed for talk and discussion |
-|-----------------|-------|------------------------------------------|
-| Carsten Bormann | Hello |                                       10 |
-| ...             |       |                                          |
+| Presenter       | Title              | # minutes needed for talk and discussion |
+|-----------------|--------------------|------------------------------------------|
+| Carsten Bormann | Welcome, Agenda    |                                       10 |
+| Ari Keränen     | RESTful IoT Design |                                       20 |
+| ...             |                    |                                          |
 
 # plugREST
 
