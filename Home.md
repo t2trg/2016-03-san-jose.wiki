@@ -61,11 +61,12 @@ understanding and stimulating our respective work.
 
 # Talk proposals
 
-| Presenter       | Title              | # minutes needed for talk and discussion |
-|-----------------|--------------------|------------------------------------------|
-| Carsten Bormann | Welcome, Agenda    |                                       10 |
-| Ari Keränen     | RESTful IoT Design |                                       20 |
-| ...             |                    |                                          |
+| Presenter          | Title              | # minutes needed for talk and discussion |
+|--------------------|--------------------|------------------------------------------|
+| Carsten Bormann    | Welcome, Agenda    |                                       10 |
+| Ari Keränen        | RESTful IoT Design |                                       20 |
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics |   20 |
+| ...                |                    |                                          |
 
 # plugREST
 
