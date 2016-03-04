@@ -63,13 +63,15 @@ understanding and stimulating our respective work.
 
 # Talk proposals
 
-| Presenter          | Title              | # minutes needed for talk and discussion |
-|--------------------|--------------------|------------------------------------------|
-| Carsten Bormann    | Welcome, Agenda    |                                       10 |
-| Ari Keränen        | RESTful IoT Design |                                       20 |
-| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 |
-| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics |   20 |
-| ...                |                    |                                          |
+| Presenter          | Title                                                                               | # minutes needed for talk and discussion |
+|--------------------+-------------------------------------------------------------------------------------+------------------------------------------|
+| Carsten Bormann    | Welcome, Agenda                                                                     |                                       10 |
+| Ari Keränen        | RESTful IoT Design                                                                  |                                       20 |
+| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models               |                                       30 |
+| Michael Koster     | Hypermedia Toolkit, Thing Object Model, Model Based Hypertext Language, Common CRUD |                                       30 |
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                              |                                       20 |
+| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                              |                                       20 |
+| ...                |                                                                                     |                                          |
 
 # plugREST
 
