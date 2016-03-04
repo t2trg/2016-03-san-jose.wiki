@@ -104,7 +104,7 @@ On Wednesday 16th, we will spend the afternoon in a joint meeting with OCF.
 |-----------------|---------------------|------------------------------------------|
 | Carsten Bormann | T2TRG overview      |                                       30 |
 | TBD             | OCF overview        |                                       30 |
-| Matthias Kovatsch | W3C WoT IG overview |                                       30 |
-| Matthias Kovatsch | OCF/IETF Alignment |                                      20 |
+| Matthias Kovatsch | W3C WoT IG overview |                                     30 |
+| Matthias Kovatsch | OCF/IETF Alignment |             15 (talk) + 20 (discussion) |
 | ...             | (specific subjects) |                                      130 |
 
