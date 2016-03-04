@@ -6,13 +6,14 @@ reality, an Internet where low-resource nodes (“things”, “constrained
 nodes”) can communicate among themselves and with the wider Internet,
 in order to partake in permissionless innovation.  The focus of the
 T2TRG is on issues that touch opportunities for standardization in the
-IETF, i.e., it starts at the adaptation layer connecting devices to
+[IETF][], i.e., it starts at the adaptation layer connecting devices to
 IP, and end at the application layer with architectures and APIs for
 communicating and making data and management functions (including
 security functions) available.
 
 [IRTF]: https://irtf.org
 [T2TRG]: https://irtf.org/t2trg
+[IETF]: https://ietf.org
 
 # March 2016 T2TRG meeting in San Jose
 
@@ -23,7 +24,8 @@ The program for this meeting will have semantic interoperability as a
 natural focus (as well as a natural progression of much of the W3C
 collaboration so far); note that security also is/has semantics.  We
 also are looking for some introductory talks in particular from North
-American players, and will share an afternoon with [OIC][].  We
+American players, and will share an afternoon with [OCF][] (which used
+to be called [OIC][]).  We
 probably also want to spend some time progressing the plugREST and
 benchmark scenario ideas.
 
@@ -32,14 +34,14 @@ benchmark scenario ideas.
   * Time: Tue 10:00..18:00, Wed 09:00..18:00
 * Location: San Jose, CA. Ericsson campus. 2795 Augustine Dr, Santa
   Clara, CA (detailed instructions will be sent to registered participants)
-  * Wed afternoon: Fairmont San Jose (with [OIC])
+  * Wed lunch and afternoon: Fremont Marriott Silicon Valley (with [OCF][])
 * Rooms: TBD (one large, additional breakout rooms available)
 * Registration link: http://goo.gl/forms/qRTKfciZzv
-* Registration deadline: 2016-02-29 (so we can do badges etc. — yes,
-  the meeting facility will be access-controlled)
+* Registration deadline extended: 2016-03-04 (yes, that's today -- so we can do badges etc.; the meeting facility will be access-controlled)
 
 [IOTSI]: https://www.iab.org/activities/workshops/iotsi/
 [OIC]: http://openinterconnect.org
+[OCF]: http://openconnectivity.org
 
 (If you want to be part of the IoTSI workshop, don't forget that the
 deadline for a position paper is February 22.)
