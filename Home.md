@@ -67,6 +67,7 @@ understanding and stimulating our respective work.
 |--------------------|--------------------|------------------------------------------|
 | Carsten Bormann    | Welcome, Agenda    |                                       10 |
 | Ari Keränen        | RESTful IoT Design |                                       20 |
+| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 |
 | Soumya Kanti Datta | Horizontal IoT Application Development using Semantics |   20 |
 | ...                |                    |                                          |
 
@@ -75,6 +76,7 @@ understanding and stimulating our respective work.
 | Presenter       | Title               | Short description                       |
 |-----------------|---------------------|-----------------------------------------|
 | Carsten Bormann | Lighting Controller | Simple laptop-based lighting controller |
+| Matthias Kovatsch | Bulb, Controller, Visualizer | Emulated light bulb, a CLI controller, a link visualizer | 
 | ...             |                     |                                         |
 
 
@@ -95,5 +97,7 @@ On Wednesday 16th, we will spend the afternoon in a joint meeting with OCF.
 |-----------------|---------------------|------------------------------------------|
 | Carsten Bormann | T2TRG overview      |                                       30 |
 | TBD             | OCF overview        |                                       30 |
-| ...             | (specific subjects) |                                      180 |
+| Matthias Kovatsch | W3C WoT IG overview |                                       30 |
+| Matthias Kovatsch | OCF/IETF Alignment |                                      20 |
+| ...             | (specific subjects) |                                      130 |
 
