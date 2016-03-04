@@ -57,8 +57,8 @@ focus items we have had in previous meetings:
 * Using REST and beyond REST
 * IoT Security
 
-We will also use the opportunity of a nearly co-located OIC meeting to
-spend an afternoon together with [OIC] with the objective of mutually
+We will also use the opportunity of a nearly co-located <s>OIC</s>OCF meeting to
+spend an afternoon together with [OCF][] with the objective of mutually
 understanding and stimulating our respective work.
 
 # Talk proposals
@@ -87,13 +87,13 @@ understanding and stimulating our respective work.
 | ...                     |                   |
 
 
-# Joint Meeting with OIC
+# Joint Meeting with OCF
 
-On Wednesday 16th, we will spend the afternoon in a joint meeting with OIC.
+On Wednesday 16th, we will spend the afternoon in a joint meeting with OCF.
 
 | Presenter       | Title               | # minutes needed for talk and discussion |
 |-----------------|---------------------|------------------------------------------|
 | Carsten Bormann | T2TRG overview      |                                       30 |
-| TBD             | OIC overview        |                                       30 |
+| TBD             | OCF overview        |                                       30 |
 | ...             | (specific subjects) |                                      180 |
 
