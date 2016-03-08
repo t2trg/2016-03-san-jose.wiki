@@ -73,7 +73,7 @@ understanding and stimulating our respective work.
 | Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                              |                                       20 | 12:00 |
 | Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                              |                                       20 | 12:20 |
 | (lunch break)      |                                                                                     |                                          | 12:40 |
-| John Strassner     | TBD (Semantics and the Internet of Things)                                          |                                       40 | 13:30 |
+| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs                        |                                       40 | 13:30 |
 | Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)                           |                                       20 | 14:10 |
 
 # plugREST afternoon
