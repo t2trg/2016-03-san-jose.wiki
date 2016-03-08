@@ -61,19 +61,22 @@ We will also use the opportunity of a nearly co-located <s>OIC</s>OCF meeting to
 spend an afternoon together with [OCF][] with the objective of mutually
 understanding and stimulating our respective work.
 
-# Talk proposals
+# Tuesday morning/early afternoon talks
 
-| Presenter          | Title                                                                               | # minutes needed for talk and discussion |
-|--------------------|-------------------------------------------------------------------------------------|------------------------------------------|
-| Carsten Bormann    | Welcome, Agenda                                                                     |                                       10 |
-| Ari Keränen        | RESTful IoT Design                                                                  |                                       20 |
-| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models               |                                       30 |
-| Michael Koster     | Hypermedia Toolkit, Thing Object Model, Model Based Hypertext Language, Common CRUD |                                       30 |
-| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                              |                                       20 |
-| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                              |                                       20 |
-| ...                |                                                                                     |                                          |
+| Presenter          | Title                                                                               | # minutes needed for talk and discussion |  Time |
+|--------------------|-------------------------------------------------------------------------------------|------------------------------------------|-------|
+| Carsten Bormann    | Welcome, Agenda                                                                     |                                       10 | 10:00 |
+| Ari Keränen        | RESTful IoT Design                                                                  |                                       20 | 10:10 |
+| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models               |                                       30 | 10:30 |
+| Michael Koster     | Hypermedia Toolkit, Thing Object Model, Model Based Hypertext Language, Common CRUD |                                       30 | 11:00 |
+| (coffee break)     |                                                                                     |                                          | 11:30 |
+| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                              |                                       20 | 12:00 |
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                              |                                       20 | 12:20 |
+| (lunch break)      |                                                                                     |                                          | 12:40 |
+| John Strassner     | TBD (Semantics and the Internet of Things)                                          |                                       40 | 13:30 |
+| Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)                           |                                       20 | 14:10 |
 
-# plugREST
+# plugREST afternoon
 
 | Presenter         | Title                        | Short description                                        |
 |-------------------|------------------------------|----------------------------------------------------------|
@@ -87,24 +90,27 @@ understanding and stimulating our respective work.
 * Discussion
 
 
-# Breakouts
+# Discussion time / breakouts
 
 | Subject                 | Coordinator       |
 |-------------------------|-------------------|
 | Using REST, beyond REST | Matthias Kovatsch |
-| IoT Security            | TBD               |
+| (dynamic)               | TBD               |
 | ...                     |                   |
 
+# Wednesday morning
+
+(to be planned based on Tuesday's progress)
 
 # Joint Meeting with OCF
 
 On Wednesday 16th, we will spend the afternoon in a joint meeting with OCF.
 
-| Presenter       | Title               | # minutes needed for talk and discussion |
-|-----------------|---------------------|------------------------------------------|
-| Carsten Bormann | T2TRG overview      |                                       30 |
-| TBD             | OCF overview        |                                       30 |
-| Matthias Kovatsch | W3C WoT IG current practices |                            30 |
-| Matthias Kovatsch | OCF/IETF Alignment |                                 15 + 20 |
-| ...             | (specific subjects) |                                      115 |
-
+| Presenter         | Title               | # minutes needed for talk and discussion |
+|-------------------|---------------------|------------------------------------------|
+| Carsten Bormann   | T2TRG overview      |                                       30 |
+| TBD               | OCF overview        |                                       30 |
+| Matthias Kovatsch | W3C WoT IG overview |                                       30 |
+| Dave Ragget       | W3C WoT IG overview |                                      30? |
+| Matthias Kovatsch | OCF/IETF Alignment  |                                  15 + 20 |
+| ...               | (specific subjects) |                                      100 |
