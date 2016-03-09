@@ -115,7 +115,7 @@ On Wednesday 16th, we will spend the afternoon in a joint meeting with OCF.
 | Carsten Bormann   | T2TRG overview      |                                       30 |
 | Ravi Subramaniam  | OIC Spec Overview   |                                       30 |
 | Daniel Park       | OCF from OIC        |                                       15 |
-| Matthias Kovatsch | W3C WoT IG overview |                                       30 |
-| Dave Ragget       | W3C WoT IG overview |                                      30? |
+| Dave Raggett      | W3C WoT Overview    |                                      30? |
+| Matthias Kovatsch | W3C WoT IG Current Practices and Plugfests |                30 |
 | Matthias Kovatsch | OCF/IETF Alignment  |                                  15 + 20 |
 | ...               | (specific subjects) |                                       70 |
