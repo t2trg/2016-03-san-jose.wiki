@@ -31,7 +31,11 @@ benchmark scenario ideas.
 
 * Date: Tue 2016-03-15 and Wed -16 (co-located with the [IAB IOTSI][IOTSI]
   workshop that follows on the next two days)
-  * Time: Tue 10:00..18:00, Wed 09:00..18:00
+  * Time: Tue 10:00..18:00, Wed 09:00..18:00 PDT
+    * Warning for participants from EU: This is Daylight Savings time
+      in the US already then (PDT from Sun March 13), but not yet in
+      the EU (EU DST starts Sun March 27).  So this is one hour LESS
+      in time difference (e.g., 8 hours to CET).
 * Location: San Jose, CA. Ericsson campus. 2795 Augustine Dr, Santa
   Clara, CA (detailed instructions will be sent to registered participants)
   * Wed lunch and afternoon: Fremont Marriott Silicon Valley (with [OCF][])
