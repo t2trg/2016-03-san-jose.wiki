@@ -93,6 +93,11 @@ understanding and stimulating our respective work.
 * Demos
 * Discussion
 
+## Remote Testing
+
+* [coap://129.132.130.252:5082/]: Bulletin Board (by ETH)</a>
+  * Bulb
+  * Light
 
 # Discussion time / breakouts
 
@@ -115,7 +120,9 @@ On Wednesday 16th, we will spend the afternoon in a joint meeting with OCF.
 | Carsten Bormann   | T2TRG overview      |                                       30 |
 | Ravi Subramaniam  | OIC Spec Overview   |                                       30 |
 | Daniel Park       | OCF from OIC        |                                       15 |
-| Dave Raggett      | W3C WoT Overview    |                                      30? |
+| Dave Raggett      | W3C WoT Overview    |                                       30 |
 | Matthias Kovatsch | W3C WoT IG Current Practices and Plugfests |                30 |
 | Matthias Kovatsch | OCF/IETF Alignment  |                                  15 + 20 |
 | ...               | (specific subjects) |                                       70 |
+
+We need to keep some time for discussion on how to collaborate and align the efforts.
