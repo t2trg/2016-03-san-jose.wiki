@@ -105,15 +105,27 @@ understanding and stimulating our respective work.
 |-------------------------|-------------------|
 | Using REST, beyond REST | Matthias Kovatsch |
 | (dynamic)               | TBD               |
+| T2TRG input to the OCF  | Carsten Bormann   |
 | ...                     |                   |
+
+# Tuesday evening meetup
+
+19:30, restaurant to be announced
 
 # Wednesday morning
 
 (to be planned based on Tuesday's progress)
 
+Potential additional subjects:
+
+* Bluetooth GATT/GAP interoperation
+* ZigBee Cluster Library
+* LPWAN considerations
+* Ownable endpoint names and certificates ([draft-fossati-core-server-name-id](https://tools.ietf.org/html/draft-fossati-core-server-name-id-00))
+
 # Joint Meeting with OCF
 
-On Wednesday 16th, we will spend the afternoon in a joint meeting with OCF.
+On Wednesday 16th, we will spend the lunch and afternoon in a joint meeting with OCF.
 
 | Presenter         | Title               | # minutes needed for talk and discussion |
 |-------------------|---------------------|------------------------------------------|
