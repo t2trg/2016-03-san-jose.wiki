@@ -37,18 +37,25 @@ benchmark scenario ideas.
       the EU (EU DST starts Sun March 27).  So this is one hour LESS
       in time difference (e.g., 8 hours to CET).
 * Location: San Jose, CA. Ericsson campus. 2795 Augustine Dr, Santa
-  Clara, CA (detailed instructions will be sent to registered participants)
+  Clara, CA
+  * There are three buildings in the Ericsson campus, but only one
+    (building A) is operational at this time. Please come to building
+    A lobby to pick up your badge. Parking is available around the
+    building and in the parking garage behind the Building C.
   * Wed lunch and afternoon: Fremont Marriott Silicon Valley (with [OCF][])
 * Rooms: TBD (one large, additional breakout rooms available)
 * Registration link: http://goo.gl/forms/qRTKfciZzv
-* Registration deadline extended: 2016-03-04 (yes, that's today -- so we can do badges etc.; the meeting facility will be access-controlled)
+  * Registration deadline has passed — if you want to come
+    unexpectedly, please contact the RG chairs so we can get you a
+    badge!
 
 [IOTSI]: https://www.iab.org/activities/workshops/iotsi/
 [OIC]: http://openinterconnect.org
 [OCF]: http://openconnectivity.org
 
-(If you want to be part of the IoTSI workshop, don't forget that the
-deadline for a position paper is February 22.)
+(To be part of the IoTSI workshop following the RG meeting on
+Thursday/Friday, you had to submit a position paper by February 22
+already.)
 
 # Focus of this meeting
 
@@ -67,18 +74,18 @@ understanding and stimulating our respective work.
 
 # Tuesday morning/early afternoon talks
 
-| Presenter          | Title                                                                               | # minutes needed for talk and discussion |  Time |
-|--------------------|-------------------------------------------------------------------------------------|------------------------------------------|-------|
-| Carsten Bormann    | Welcome, Agenda                                                                     |                                       10 | 10:00 |
-| Ari Keränen        | RESTful IoT Design                                                                  |                                       20 | 10:10 |
-| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models               |                                       30 | 10:30 |
-| Michael Koster     | Hypermedia Toolkit, Thing Object Model, Model Based Hypertext Language, Common CRUD |                                       30 | 11:00 |
-| (coffee break)     |                                                                                     |                                          | 11:30 |
-| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                              |                                       20 | 12:00 |
-| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                              |                                       20 | 12:20 |
-| (lunch break)      |                                                                                     |                                          | 12:40 |
-| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs                        |                                       40 | 13:30 |
-| Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)                           |                                       20 | 14:10 |
+| Presenter          | Title                                                                 | # minutes needed for talk and discussion |  Time |
+|--------------------|-----------------------------------------------------------------------|------------------------------------------|-------|
+| Carsten Bormann    | Welcome, Agenda                                                       |                                       10 | 10:00 |
+| Ari Keränen        | RESTful IoT Design                                                    |                                       20 | 10:10 |
+| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 | 10:30 |
+| Michael Koster     | Research Topics in Machine Hypermedia System Design                   |                                       30 | 11:00 |
+| (coffee break)     |                                                                       |                                          | 11:30 |
+| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 12:00 |
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                |                                       20 | 12:20 |
+| (lunch break)      |                                                                       |                                          | 12:40 |
+| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 13:30 |
+| Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:10 |
 
 # plugREST afternoon
 
