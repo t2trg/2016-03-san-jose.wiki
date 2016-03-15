@@ -79,24 +79,24 @@ understanding and stimulating our respective work.
 | Presenter          | Title                                                                 | # minutes needed for talk and discussion |  Time |    |
 |--------------------|-----------------------------------------------------------------------|------------------------------------------|-------|----|
 | Carsten Bormann    | Welcome, Agenda                                                       |                                       10 | 10:00 | 00 |
-| Ari Keränen        | RESTful IoT Design                                                    |                                       20 | 10:10 |   10 |
-| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 | 10:30 |   11 |
-| Michael Koster     | Research Topics in Machine Hypermedia System Design                   |                                       30 | 11:00 |   12 |
+| Ari Keränen        | RESTful IoT Design                                                    |                                       20 | 10:10 | 10 |
+| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 | 10:30 | 11 |
+| Michael Koster     | Research Topics in Machine Hypermedia System Design                   |                                       30 | 11:00 | 12 |
 | (coffee break)     |                                                                       |                                          | 11:30 |    |
-| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 12:00 |   13 |
-| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                |                                       20 | 12:20 |   14 |
+| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 12:00 | 13 |
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                |                                       20 | 12:20 | 14 |
 | (lunch break)      |                                                                       |                                          | 12:40 |    |
-| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 13:30 |   15 |
-| Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:10 |   16 |
+| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 13:30 | 15 |
+| Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:10 | 16 |
 
 # plugREST afternoon
 
-| Presenter         | Title                                                   | Short description                                        |
-|-------------------|---------------------------------------------------------|----------------------------------------------------------|
-| Carsten Bormann   | Lighting Controller                                     | Simple laptop-based lighting controller                  |
-| Matthias Kovatsch | Bulb, Controller, Visualizer                            | Emulated light bulb, a CLI controller, a link visualizer |
-| Michael Koster    | HATEOAS discovery and control of a connected light bulb |                                                          |
-| ...               |                                                         |                                                          |
+| Presenter         | Title                                                   | Short description                                        |    |
+|-------------------|---------------------------------------------------------|----------------------------------------------------------|----|
+| Carsten Bormann   | Lighting Controller                                     | Simple laptop-based lighting controller                  | 21 |
+| Matthias Kovatsch | Bulb, Controller, Visualizer                            | Emulated light bulb, a CLI controller, a link visualizer | 22 |
+| Michael Koster    | HATEOAS discovery and control of a connected light bulb |                                                          | 23 |
+| ...               |                                                         |                                                          |    |
 
 * Pitches
 * Demos
