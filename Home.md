@@ -119,7 +119,11 @@ understanding and stimulating our respective work.
 
 # Tuesday evening meetup
 
-19:30, restaurant to be announced
+19:30 at the Nemea Greek Taverna
+
+http://nemeagreektaverna.com/
+
+Address: 96 South First Street, San Jose, CA 95113
 
 # Wednesday morning
 
