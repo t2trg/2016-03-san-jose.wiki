@@ -20,6 +20,8 @@ security functions) available.
 The March 2016 T2TRG meeting will take place immediately before the
 [IAB Workshop on IoT Semantic Interoperability][IOTSI] in San Jose.
 
+## [Join Hangout](https://plus.google.com/hangouts/_/bomthsflordmhfhplund2imm64e)
+
 The program for this meeting will have semantic interoperability as a
 natural focus (as well as a natural progression of much of the W3C
 collaboration so far); note that security also is/has semantics.  We
