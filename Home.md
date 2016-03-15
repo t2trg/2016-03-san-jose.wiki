@@ -81,11 +81,11 @@ understanding and stimulating our respective work.
 | Carsten Bormann   | Welcome, Agenda                                                       |                                       10 | 10:00 | 00 |
 | Ari Keränen       | RESTful IoT Design                                                    |                                       20 | 11:10 | 10 |
 | Matthias Kovatsch | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 | 11:30 | 11 |
-| Michael Koster    | Research Topics in Machine Hypermedia System Design                   |                                       30 | 12:00 | 12 |
 | (lunch break)     |                                                                       |                                          | 12:40 |    |
-| Carsten Bormann   | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 13:20 | 13 |
-| John Strassner    | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 13:40 | 15 |
-| Qin Wu            | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:20 | 16 |
+| Michael Koster    | Research Topics in Machine Hypermedia System Design                   |                                       30 | 13:20 | 12 |
+| Carsten Bormann   | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 13:50 | 13 |
+| John Strassner    | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 14:10 | 15 |
+| Qin Wu            | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:50 | 16 |
 
 # plugREST afternoon
 
