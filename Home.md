@@ -76,18 +76,18 @@ understanding and stimulating our respective work.
 
 # Tuesday morning/early afternoon talks
 
-| Presenter          | Title                                                                 | # minutes needed for talk and discussion |  Time |
-|--------------------|-----------------------------------------------------------------------|------------------------------------------|-------|
-| Carsten Bormann    | Welcome, Agenda                                                       |                                       10 | 10:00 |
-| Ari Keränen        | RESTful IoT Design                                                    |                                       20 | 10:10 |
-| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 | 10:30 |
-| Michael Koster     | Research Topics in Machine Hypermedia System Design                   |                                       30 | 11:00 |
-| (coffee break)     |                                                                       |                                          | 11:30 |
-| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 12:00 |
-| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                |                                       20 | 12:20 |
-| (lunch break)      |                                                                       |                                          | 12:40 |
-| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 13:30 |
-| Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:10 |
+| Presenter          | Title                                                                 | # minutes needed for talk and discussion |  Time |    |
+|--------------------|-----------------------------------------------------------------------|------------------------------------------|-------|----|
+| Carsten Bormann    | Welcome, Agenda                                                       |                                       10 | 10:00 | 00 |
+| Ari Keränen        | RESTful IoT Design                                                    |                                       20 | 10:10 |   10 |
+| Matthias Kovatsch  | Semantic Interoperability Requires Self-describing Interaction Models |                                       30 | 10:30 |   11 |
+| Michael Koster     | Research Topics in Machine Hypermedia System Design                   |                                       30 | 11:00 |   12 |
+| (coffee break)     |                                                                       |                                          | 11:30 |    |
+| Carsten Bormann    | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 12:00 |   13 |
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics                |                                       20 | 12:20 |   14 |
+| (lunch break)      |                                                                       |                                          | 12:40 |    |
+| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 13:30 |   15 |
+| Qin Wu             | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:10 |   16 |
 
 # plugREST afternoon
 
@@ -131,6 +131,7 @@ Potential additional subjects:
 * ZigBee Cluster Library
 * LPWAN considerations
 * Ownable endpoint names and certificates ([draft-fossati-core-server-name-id](https://tools.ietf.org/html/draft-fossati-core-server-name-id-00))
+* A viewpoint on Security (51)
 
 # Joint Meeting with OCF
 
