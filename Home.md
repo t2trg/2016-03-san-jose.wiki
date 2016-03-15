@@ -86,6 +86,7 @@ understanding and stimulating our respective work.
 | Carsten Bormann   | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 13:50 | 13 |
 | John Strassner    | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 14:10 | 15 |
 | Qin Wu            | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:50 | 16 |
+| Robert Cragie     | Introduction to ZCL and ZCL-over-IP                                   |                                       10 | 15:10 | 61 |
 
 # plugREST afternoon
 
