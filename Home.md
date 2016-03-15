@@ -89,12 +89,12 @@ understanding and stimulating our respective work.
 
 # plugREST afternoon
 
-| Presenter         | Title                        | Short description                                        |
-|-------------------|------------------------------|----------------------------------------------------------|
-| Carsten Bormann   | Lighting Controller          | Simple laptop-based lighting controller                  |
-| Matthias Kovatsch | Bulb, Controller, Visualizer | Emulated light bulb, a CLI controller, a link visualizer |
-| Michael Koster    | Hypermedia Toolkit           |                                                          |
-| ...               |                              |                                                          |
+| Presenter         | Title                                                   | Short description                                        |
+|-------------------|---------------------------------------------------------|----------------------------------------------------------|
+| Carsten Bormann   | Lighting Controller                                     | Simple laptop-based lighting controller                  |
+| Matthias Kovatsch | Bulb, Controller, Visualizer                            | Emulated light bulb, a CLI controller, a link visualizer |
+| Michael Koster    | HATEOAS discovery and control of a connected light bulb |                                                          |
+| ...               |                                                         |                                                          |
 
 * Pitches
 * Demos
