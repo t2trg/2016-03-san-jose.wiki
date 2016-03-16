@@ -134,9 +134,9 @@ Address: 96 South First Street, San Jose, CA 95113
 
 | Presenter          | Title                                                        | # minutes needed for talk and discussion |  Time |  # |
 |--------------------|--------------------------------------------------------------|------------------------------------------|-------|----|
-| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics       |                                       20 | 09:00 | 14 |
-| Robin Heydon       | Bluetooth GATT                                               |                                       60 | 09:30 |    |
-| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs |                                       40 | 10:20 | 15 |
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics       |                               (canceled) | 09:00 | 14 |
+| Robin Heydon       | Bluetooth GATT, GAP                                          |                                       90 | 09:00 | 62 |
+| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs |                                       40 | 10:30 | 15 |
 
 (to be planned based on Tuesday's progress)
 
@@ -148,14 +148,14 @@ Potential additional subjects:
 
 On Wednesday 16th, we will spend the lunch and afternoon in a joint meeting with OCF.
 
-| Presenter         | Title               | # minutes needed for talk and discussion |
-|-------------------|---------------------|------------------------------------------|
-| Carsten Bormann   | T2TRG overview      |                                       30 |
-| Ravi Subramaniam  | OIC Spec Overview   |                                       30 |
-| Daniel Park       | OCF from OIC        |                                       15 |
-| Dave Raggett      | W3C WoT Overview    |                                       30 |
-| Matthias Kovatsch | W3C WoT IG Current Practices and Plugfests |                30 |
-| Matthias Kovatsch | OCF/IETF Alignment  |                                  15 + 20 |
-| ...               | (specific subjects) |                                       70 |
+| Presenter         | Title                                      | # minutes needed for talk and discussion |    |
+|-------------------|--------------------------------------------|------------------------------------------|----|
+| Carsten Bormann   | T2TRG overview                             |                                       30 | 70 |
+| Daniel Park       | OCF from OIC                               |                                       15 | 71 |
+| Ravi Subramaniam  | OIC Spec Overview                          |                                       30 | 72 |
+| Dave Raggett      | W3C WoT Overview                           |                                       30 | 73 |
+| Matthias Kovatsch | W3C WoT IG Current Practices and Plugfests |                                       30 | 74 |
+| Matthias Kovatsch | OCF/IETF Alignment                         |                                  15 + 20 | 75 |
+| ...               | (specific subjects)                        |                                       70 |    |
 
 We need to keep some time for discussion on how to collaborate and align the efforts.
