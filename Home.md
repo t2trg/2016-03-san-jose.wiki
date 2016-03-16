@@ -84,7 +84,6 @@ understanding and stimulating our respective work.
 | (lunch break)     |                                                                       |                                          | 12:40 |    |
 | Michael Koster    | Research Topics in Machine Hypermedia System Design                   |                                       30 | 13:20 | 12 |
 | Carsten Bormann   | YANG, CoMI, COOL: Managing IoT in a mostly RESTful way                |                                       20 | 13:50 | 13 |
-| John Strassner    | Semantic Interoperability Using Models, Ontologies, and DSLs          |                                       40 | 14:10 | 15 |
 | Qin Wu            | TBD (strawman proposal on Network Telemetry and Analysis)             |                                       20 | 14:50 | 16 |
 | Robert Cragie     | Introduction to ZCL and ZCL-over-IP                                   |                                       10 | 15:10 | 61 |
 
@@ -107,6 +106,13 @@ understanding and stimulating our respective work.
   * Bulb
   * Light
 
+# Overtime
+
+| Presenter         | Title                                                                                                                                                                                                     | # minutes needed for talk and discussion |  Time | #  |
+|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|-------|----|
+| Hannes Tschofenig | [draft-fossati-core-server-name-id](https://tools.ietf.org/html/draft-fossati-core-server-name-id-00[draft-fossati-core-server-name-id](https://tools.ietf.org/html/draft-fossati-core-server-name-id-00) |                                          | 18:00 | -- |
+| Carsten Bormann   | A model for device-manager delegation                                                                                                                                                                     |                                          | 18:30 | 51 |
+
 # Discussion time / breakouts
 
 | Subject                 | Coordinator       |
@@ -126,20 +132,17 @@ Address: 96 South First Street, San Jose, CA 95113
 
 # Wednesday morning
 
-| Presenter          | Title                                                  | # minutes needed for talk and discussion |  Time |  # |
-|--------------------|--------------------------------------------------------|------------------------------------------|-------|----|
-| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics |                                       20 | 09:00 | 14 |
-
+| Presenter          | Title                                                        | # minutes needed for talk and discussion |  Time |  # |
+|--------------------|--------------------------------------------------------------|------------------------------------------|-------|----|
+| Soumya Kanti Datta | Horizontal IoT Application Development using Semantics       |                                       20 | 09:00 | 14 |
+| Robin Heydon       | Bluetooth GATT                                               |                                       60 | 09:30 |    |
+| John Strassner     | Semantic Interoperability Using Models, Ontologies, and DSLs |                                       40 | 10:20 | 15 |
 
 (to be planned based on Tuesday's progress)
 
 Potential additional subjects:
 
-* Bluetooth GATT/GAP interoperation
-* ZigBee Cluster Library
 * LPWAN considerations
-* Ownable endpoint names and certificates ([draft-fossati-core-server-name-id](https://tools.ietf.org/html/draft-fossati-core-server-name-id-00))
-* A viewpoint on Security (51)
 
 # Joint Meeting with OCF
 
